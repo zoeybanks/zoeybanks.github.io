@@ -3,7 +3,7 @@ layout: post
 title: Lucy Bronze
 date: 2026-12-04
 description: 
-img: lucy bronze.png
+img: lucybronze.png
 tags: [players]
 ---
 
